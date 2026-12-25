@@ -1,0 +1,292 @@
+[2026-12-24 11:51:34] =============================================
+[2026-12-24 11:51:34] PIPELINE STARTED - FULL MODE
+[2026-12-24 11:51:34] Full mode: refreshing raw data first.
+[2026-12-24 11:51:34] PIPELINE FAILED: Script not found: C:\Users\Vaibhav\Bundesliga_Intelligence\src\download _all.py
+[2026-12-24 11:53:47] =============================================
+[2026-12-24 11:53:47] PIPELINE STARTED - FULL MODE
+[2026-12-24 11:53:47] Full mode: refreshing raw data first.
+[2026-12-24 11:53:47] Running download_all.py (attempt 1/3)
+[2026-12-24 11:53:49] Already downloaded: data\raw\bl1_2010.json
+Already downloaded: data\raw\bl1_2011.json
+Already downloaded: data\raw\bl1_2012.json
+Already downloaded: data\raw\bl1_2013.json
+Already downloaded: data\raw\bl1_2014.json
+Already downloaded: data\raw\bl1_2015.json
+Already downloaded: data\raw\bl1_2016.json
+Already downloaded: data\raw\bl1_2017.json
+Already downloaded: data\raw\bl1_2018.json
+Already downloaded: data\raw\bl1_2019.json
+Already downloaded: data\raw\bl1_2020.json
+Already downloaded: data\raw\bl1_2021.json
+Already downloaded: data\raw\bl1_2022.json
+Already downloaded: data\raw\bl1_2023.json
+Already downloaded: data\raw\bl1_2024.json
+Already downloaded: data\raw\bl1_2025.json
+Already downloaded: data\raw\bl2_2010.json
+Already downloaded: data\raw\bl2_2011.json
+Already downloaded: data\raw\bl2_2012.json
+Already downloaded: data\raw\bl2_2013.json
+Already downloaded: data\raw\bl2_2014.json
+Already downloaded: data\raw\bl2_2015.json
+Already downloaded: data\raw\bl2_2016.json
+Already downloaded: data\raw\bl2_2017.json
+Already downloaded: data\raw\bl2_2018.json
+Already downloaded: data\raw\bl2_2019.json
+Already downloaded: data\raw\bl2_2020.json
+Already downloaded: data\raw\bl2_2021.json
+Already downloaded: data\raw\bl2_2022.json
+Already downloaded: data\raw\bl2_2023.json
+Already downloaded: data\raw\bl2_2024.json
+Already downloaded: data\raw\bl2_2025.json
+
+Download process completed!
+[2026-12-24 11:53:49] SUCCESS: download_all.py
+[2026-12-24 11:53:49] Running extract.py (attempt 1/3)
+[2026-12-24 11:53:53] Fetching bl1 season 2025...
+Saved 306 matches to data\raw\bl1_2025.json
+Total matches: 306
+[2026-12-24 11:53:53] SUCCESS: extract.py
+[2026-12-24 11:53:53] Running load_matches.py (attempt 1/3)
+[2026-12-24 11:54:00] Loading: bl1_2010.json
+Loading: bl1_2011.json
+Loading: bl1_2012.json
+Loading: bl1_2013.json
+Loading: bl1_2014.json
+Loading: bl1_2015.json
+Loading: bl1_2016.json
+Loading: bl1_2017.json
+Loading: bl1_2018.json
+Loading: bl1_2019.json
+Loading: bl1_2020.json
+Loading: bl1_2021.json
+Loading: bl1_2022.json
+Loading: bl1_2023.json
+Loading: bl1_2024.json
+Loading: bl1_2025.json
+Loading: bl2_2010.json
+Loading: bl2_2011.json
+Loading: bl2_2012.json
+Loading: bl2_2013.json
+Loading: bl2_2014.json
+Loading: bl2_2015.json
+Loading: bl2_2016.json
+Loading: bl2_2017.json
+Loading: bl2_2018.json
+Loading: bl2_2019.json
+Loading: bl2_2020.json
+Loading: bl2_2021.json
+Loading: bl2_2022.json
+Loading: bl2_2023.json
+Loading: bl2_2024.json
+Loading: bl2_2025.json
+
+Match loading completed!
+Total matches processed: 9792
+[2026-12-24 11:54:00] SUCCESS: load_matches.py
+[2026-12-24 11:54:00] Running load_goals.py (attempt 1/3)
+[2026-12-24 11:54:11] Loading: bl1_2010.json
+Loading: bl1_2011.json
+Loading: bl1_2012.json
+Loading: bl1_2013.json
+Loading: bl1_2014.json
+Loading: bl1_2015.json
+Loading: bl1_2016.json
+Loading: bl1_2017.json
+Loading: bl1_2018.json
+Loading: bl1_2019.json
+Loading: bl1_2020.json
+Loading: bl1_2021.json
+Loading: bl1_2022.json
+Loading: bl1_2023.json
+Loading: bl1_2024.json
+Loading: bl1_2025.json
+Loading: bl2_2010.json
+Loading: bl2_2011.json
+Loading: bl2_2012.json
+Loading: bl2_2013.json
+Loading: bl2_2014.json
+Loading: bl2_2015.json
+Loading: bl2_2016.json
+Loading: bl2_2017.json
+Loading: bl2_2018.json
+Loading: bl2_2019.json
+Loading: bl2_2020.json
+Loading: bl2_2021.json
+Loading: bl2_2022.json
+Loading: bl2_2023.json
+Loading: bl2_2024.json
+Loading: bl2_2025.json
+
+Loading completed!
+Goals processed: 27983
+New goals inserted: 0
+[2026-12-24 11:54:11] SUCCESS: load_goals.py
+[2026-12-24 11:54:11] Running load_venues.py (attempt 1/3)
+[2026-12-24 11:54:13] Successfully loaded 244 unique venues.
+[2026-12-24 11:54:13] SUCCESS: load_venues.py
+[2026-12-24 11:54:13] Running dq_checks.py (attempt 1/3)
+[2026-12-24 11:54:15] ===== DATA QUALITY REPORT =====
+
+Duplicate match IDs: PASS | Failed rows: 0
+Missing match IDs: PASS | Failed rows: 0
+Missing match dates: PASS | Failed rows: 0
+Missing league codes: PASS | Failed rows: 0
+Invalid league codes: PASS | Failed rows: 0
+Missing home team details: PASS | Failed rows: 0
+Missing away team details: PASS | Failed rows: 0
+Same team playing itself: PASS | Failed rows: 0
+Negative match scores: PASS | Failed rows: 0
+Finished matches without scores: PASS | Failed rows: 0
+Goals without matching matches: PASS | Failed rows: 0
+Negative goal minutes: PASS | Failed rows: 0
+
+Data quality checks completed!
+Total checks: 12
+[2026-12-24 11:54:15] SUCCESS: dq_checks.py
+[2026-12-24 11:54:15] PIPELINE COMPLETED SUCCESSFULLY
+[2026-12-24 13:47:22.975793] Running download_all.py
+[2026-12-24 13:47:23.524055] Already downloaded: data\raw\bl1_2010.json
+Already downloaded: data\raw\bl1_2011.json
+Already downloaded: data\raw\bl1_2012.json
+Already downloaded: data\raw\bl1_2013.json
+Already downloaded: data\raw\bl1_2014.json
+Already downloaded: data\raw\bl1_2015.json
+Already downloaded: data\raw\bl1_2016.json
+Already downloaded: data\raw\bl1_2017.json
+Already downloaded: data\raw\bl1_2018.json
+Already downloaded: data\raw\bl1_2019.json
+Already downloaded: data\raw\bl1_2020.json
+Already downloaded: data\raw\bl1_2021.json
+Already downloaded: data\raw\bl1_2022.json
+Already downloaded: data\raw\bl1_2023.json
+Already downloaded: data\raw\bl1_2024.json
+Already downloaded: data\raw\bl1_2025.json
+Already downloaded: data\raw\bl2_2010.json
+Already downloaded: data\raw\bl2_2011.json
+Already downloaded: data\raw\bl2_2012.json
+Already downloaded: data\raw\bl2_2013.json
+Already downloaded: data\raw\bl2_2014.json
+Already downloaded: data\raw\bl2_2015.json
+Already downloaded: data\raw\bl2_2016.json
+Already downloaded: data\raw\bl2_2017.json
+Already downloaded: data\raw\bl2_2018.json
+Already downloaded: data\raw\bl2_2019.json
+Already downloaded: data\raw\bl2_2020.json
+Already downloaded: data\raw\bl2_2021.json
+Already downloaded: data\raw\bl2_2022.json
+Already downloaded: data\raw\bl2_2023.json
+Already downloaded: data\raw\bl2_2024.json
+Already downloaded: data\raw\bl2_2025.json
+
+Download process completed!
+
+[2026-12-24 13:47:23.525338] SUCCESS: download_all.py
+[2026-12-24 13:47:23.525872] Running extract.py
+[2026-12-24 13:47:26.085136] Fetching bl1 season 2025...
+Saved 306 matches to data\raw\bl1_2025.json
+Total matches: 306
+
+[2026-12-24 13:47:26.086057] SUCCESS: extract.py
+[2026-12-24 13:47:26.086782] Running load_matches.py
+[2026-12-24 13:47:30.117207] Loading: bl1_2010.json
+Loading: bl1_2011.json
+Loading: bl1_2012.json
+Loading: bl1_2013.json
+Loading: bl1_2014.json
+Loading: bl1_2015.json
+Loading: bl1_2016.json
+Loading: bl1_2017.json
+Loading: bl1_2018.json
+Loading: bl1_2019.json
+Loading: bl1_2020.json
+Loading: bl1_2021.json
+Loading: bl1_2022.json
+Loading: bl1_2023.json
+Loading: bl1_2024.json
+Loading: bl1_2025.json
+Loading: bl2_2010.json
+Loading: bl2_2011.json
+Loading: bl2_2012.json
+Loading: bl2_2013.json
+Loading: bl2_2014.json
+Loading: bl2_2015.json
+Loading: bl2_2016.json
+Loading: bl2_2017.json
+Loading: bl2_2018.json
+Loading: bl2_2019.json
+Loading: bl2_2020.json
+Loading: bl2_2021.json
+Loading: bl2_2022.json
+Loading: bl2_2023.json
+Loading: bl2_2024.json
+Loading: bl2_2025.json
+
+Match loading completed!
+Total matches processed: 9792
+
+[2026-12-24 13:47:30.117980] SUCCESS: load_matches.py
+[2026-12-24 13:47:30.119270] Running load_goals.py
+[2026-12-24 13:47:36.350151] Loading: bl1_2010.json
+Loading: bl1_2011.json
+Loading: bl1_2012.json
+Loading: bl1_2013.json
+Loading: bl1_2014.json
+Loading: bl1_2015.json
+Loading: bl1_2016.json
+Loading: bl1_2017.json
+Loading: bl1_2018.json
+Loading: bl1_2019.json
+Loading: bl1_2020.json
+Loading: bl1_2021.json
+Loading: bl1_2022.json
+Loading: bl1_2023.json
+Loading: bl1_2024.json
+Loading: bl1_2025.json
+Loading: bl2_2010.json
+Loading: bl2_2011.json
+Loading: bl2_2012.json
+Loading: bl2_2013.json
+Loading: bl2_2014.json
+Loading: bl2_2015.json
+Loading: bl2_2016.json
+Loading: bl2_2017.json
+Loading: bl2_2018.json
+Loading: bl2_2019.json
+Loading: bl2_2020.json
+Loading: bl2_2021.json
+Loading: bl2_2022.json
+Loading: bl2_2023.json
+Loading: bl2_2024.json
+Loading: bl2_2025.json
+
+Loading completed!
+Goals processed: 27983
+New goals inserted: 0
+
+[2026-12-24 13:47:36.351020] SUCCESS: load_goals.py
+[2026-12-24 13:47:36.351692] Running load_venues.py
+[2026-12-24 13:47:37.279149] Successfully loaded 244 unique venues.
+
+[2026-12-24 13:47:37.280071] SUCCESS: load_venues.py
+[2026-12-24 13:47:37.280690] Running dq_checks.py
+[2026-12-24 13:47:38.237070] 
+===== DATA QUALITY REPORT =====
+
+Duplicate match IDs: PASS | Failed rows: 0
+Missing match IDs: PASS | Failed rows: 0
+Missing match dates: PASS | Failed rows: 0
+Missing league codes: PASS | Failed rows: 0
+Invalid league codes: PASS | Failed rows: 0
+Missing home team details: PASS | Failed rows: 0
+Missing away team details: PASS | Failed rows: 0
+Same team playing itself: PASS | Failed rows: 0
+Negative match scores: PASS | Failed rows: 0
+Finished matches without scores: PASS | Failed rows: 0
+Goals without matching matches: PASS | Failed rows: 0
+Negative goal minutes: PASS | Failed rows: 0
+
+Data quality checks completed!
+Total checks: 12
+
+[2026-12-24 13:47:38.238092] SUCCESS: dq_checks.py
+[2026-12-24 13:47:38.253204] PIPELINE COMPLETED SUCCESSFULLY
